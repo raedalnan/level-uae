@@ -4,23 +4,23 @@ import DestinationCard from "./destination-card";
 const topDestinations: Destination[] = [
   {
     id: 1,
-    location: "Rome, Italy",
-    price: "$5.42k",
-    duration: "10 Days Trip",
+    name: "M/s. Bridge education DMCC",
+    price: "",
+    duration: "Jumeirah Village, Dubai, UAE",
     image: "/italy.jpg",
   },
   {
     id: 2,
-    location: "London, UK",
-    price: "$4.2k",
-    duration: "12 Days Trip",
+    name: "A New Icon Rising in Arjan",
+    price: "",
+    duration: "Dubai, UAE",
     image: "/london.jpg",
   },
   {
     id: 3,
-    location: "Full Europe",
-    price: "$15k",
-    duration: "28 Days Trip",
+    name: "AZIZI VENICE",
+    price: "RESEDENTIAL BUILDING",
+    duration: "Dubai, UAE",
     image: "/europe.jpg",
   },
 ];

@@ -5,42 +5,34 @@ import Wrapper from "./wrapper";
 const partners: Partner[] = [
   {
     id: 1,
-    name: "Microsoft",
-    logo: "https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg",
+    name: "Emaar",
+    logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Emaar_logo.svg/1200px-Emaar_logo.svg.png",
   },
   {
     id: 2,
-    name: "Netflix",
-    logo: "https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg",
+    name: "AECOM",
+    logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/AECOM_logo.svg/302px-AECOM_logo.svg.png",
   },
   {
     id: 3,
-    name: "Amazon",
-    logo: "https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg",
+    name: "Damac",
+    logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Damac_logo.svg/1920px-Damac_logo.svg.png",
   },
 
   {
     id: 5,
-    name: "Slack",
-    logo: "https://upload.wikimedia.org/wikipedia/commons/7/76/Slack_Icon.png", // Wordmark alternative
+    name: "Hr",
+    logo: "/hr.jpg", 
   },
-  {
-    id: 6,
-    name: "Spotify",
-    logo: "https://upload.wikimedia.org/wikipedia/commons/1/19/Spotify_logo_without_text.svg",
-  },
-  {
-    id: 7,
-    name: "Dropbox",
-    logo: "https://upload.wikimedia.org/wikipedia/commons/7/78/Dropbox_Icon.svg",
-  },
+  
 ];
 
 export default function PartnersSection() {
   return (
     <section className="py-20">
+      <h2 className="text-center text-4xl font-bold font-poppins mb-18">Major Clients</h2>
       <Wrapper>
-        <div className="flex gap-6 justify-between items-center ">
+        <div className="flex gap-6 justify-evenly items-center ">
           {partners.map((item) => (
             <PartnerItem key={item.id} partner={item} />
           ))}

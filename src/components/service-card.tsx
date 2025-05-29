@@ -4,7 +4,7 @@ import Image from "next/image";
 export default function ServiceCard({ service }: { service: Service }) {
   return (
     <div className="cursor-pointer p-10   hover:shadow-xl transition rounded-md hover:bg-white text-center">
-      <div className="relative h-24 w-24 mx-auto">
+      <div className="relative h-38 w-38 mx-auto">
         <Image className="object-contain" fill src={service.icon} alt={""} />
       </div>
       <h3 className="mt-8 font-poppins text-xl font-semibold capitalize">

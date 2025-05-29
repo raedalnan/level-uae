@@ -1,5 +1,6 @@
 import { Destination } from "@/lib/types";
 import Image from "next/image";
+import Link from "next/link";
 import { FaLocationArrow } from "react-icons/fa";
 
 export default function DestinationCard({
@@ -8,6 +9,7 @@ export default function DestinationCard({
   destination: Destination;
 }) {
   return (
+    <Link href={`/projects`}>
     <div className="cursor-pointer shadow-xl hover:shadow-2xl rounded-md overflow-hidden relative h-[457px]">
       <Image
         className="object-cover z-0"
@@ -15,17 +17,19 @@ export default function DestinationCard({
         src={destination.image}
         alt={""}
       />
-      <div className="absolute bottom-0 left-0 right-0 z-10 px-6 pt-4 pb-10 text-dark bg-white">
-        <h5 className="flex justify-between font-poppins text-lg items-center">
-          {destination.location}
-          <span> {destination.price}</span>
+      <div className="absolute bottom-0 left-0 right-0 z-10 px-6 pt-4 pb-10 bg-white">
+        <h5 className="flex justify-between text-primary text-2xl font-bold font-poppins items-center">
+          {destination.name}
+          
         </h5>
-
+        <span className="text-xs"> {destination.price}</span>
         <p className="mt-5 flex gap-2 items-center capitalize text-lg">
           <FaLocationArrow className="text-black" />
           {destination.duration}
         </p>
+        
       </div>
     </div>
+    </Link>
   );
 }

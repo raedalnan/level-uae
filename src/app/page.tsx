@@ -4,17 +4,17 @@ import PartnersSection from "@/components/partners-section";
 import ServicesSection from "@/components/services-section";
 import SubscribeSection from "@/components/subscribe-section";
 import Testimonials from "@/components/testimonials";
-import TopDestinations from "@/components/top-destinations";
+import TopProjects from "@/components/top-projects";
 
 export default function Home() {
   return (
     <main>
       <HeroSection />
       <ServicesSection />
-      <TopDestinations />
+      <TopProjects />
 
       {/* <AviationBanner /> */}
-      <BookingSteps />
+      {/* <BookingSteps /> */}
       <Testimonials />
       <PartnersSection />
       <SubscribeSection />

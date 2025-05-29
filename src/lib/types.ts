@@ -18,7 +18,7 @@ export type BaseProps = {
 
   export type Destination = {
     id: number;
-    location: string;
+    name: string;
     price: string;
     duration: string;
     image: string;

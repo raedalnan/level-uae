@@ -6,7 +6,7 @@ export default function ServicesSection() {
   return (
     <section className=" py-10">
       <Wrapper>
-        <SectionHeader subtitle="our services" title="We Offer Best Services" />
+        <SectionHeader subtitle="our services" title="Two Domains. One Standard of Excellence." />
 
         <ServiceGrid />
       </Wrapper>
