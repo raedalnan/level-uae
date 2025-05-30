@@ -18,7 +18,7 @@ export default function DestinationCard({
         alt={""}
       />
       <div className="absolute bottom-0 left-0 right-0 z-10 px-6 pt-4 pb-10 bg-white">
-        <h5 className="flex justify-between text-primary text-2xl font-bold font-poppins items-center">
+        <h5 className="flex justify-between text-primary text-xl font-bold font-poppins items-center">
           {destination.name}
           
         </h5>

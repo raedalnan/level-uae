@@ -12,7 +12,7 @@ const navLinks: NavLink[] = [
 
 export default function Navigation() {
   return (
-    <nav className="hidden md:block">
+    <nav className="hidden md:block my-5">
       <ul className="flex gap-8 items-center">
         {navLinks.map((link) => (
           <li key={link.href}>

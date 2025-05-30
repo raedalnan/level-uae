@@ -26,7 +26,7 @@ export default function Footer() {
           <div className="flex gap-6 flex-col items-center">
             <Logo />
             <p className="text-dark text-sm mt-5">
-              Book your trip in minute, get full Control for much longer.
+            Every project tells a story — see how LEVEL redefines design across the UAE and beyond.
             </p>
           </div>
           <div className="flex flex-col items-center">
@@ -35,8 +35,11 @@ export default function Footer() {
           <div className="flex flex-col items-center">
             <FooterLinksGroup title="More" links={moreLinks} />
           </div>
-          <div className="sm:col-span-2 flex justify-center">
+          <div className="sm:col-span-2 flex flex-col items-center justify-center">
             <SocialIcons />
+            <h4 className="text-primary text-base my-6 tracking-wider">Get in Touch</h4>
+            <p className="text-sm text-[#bbb] my-[0.3rem]">Email: info@leveluae.com</p>
+            <p className="text-sm text-[#bbb] my-[0.3rem]">Phone: +971 58 500 5061</p>
           </div>
         </div>
 

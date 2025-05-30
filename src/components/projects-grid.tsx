@@ -7,21 +7,21 @@ const topDestinations: Destination[] = [
     name: "M/s. Bridge education DMCC",
     price: "",
     duration: "Jumeirah Village, Dubai, UAE",
-    image: "/italy.jpg",
+    image: "/DMCC.jpg",
   },
   {
     id: 2,
     name: "A New Icon Rising in Arjan",
     price: "",
     duration: "Dubai, UAE",
-    image: "/london.jpg",
+    image: "/arjan.jpg",
   },
   {
     id: 3,
     name: "AZIZI VENICE",
-    price: "RESEDENTIAL BUILDING",
+    price: "",
     duration: "Dubai, UAE",
-    image: "/europe.jpg",
+    image: "/azizi.jpg",
   },
 ];
 

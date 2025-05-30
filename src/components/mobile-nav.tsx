@@ -6,10 +6,12 @@ import { motion } from "motion/react";
 import Link from "next/link";
 
 const navLinks: NavLink[] = [
-  { label: "Destinations", href: "/destinations" },
-  { label: "Hotels", href: "/hotels" },
-  { label: "Flights", href: "/flights" },
-  { label: "Bookings", href: "/bookings" },
+  { label: "Home", href: "/" },
+  { label: "BIM-solutions", href: "/bim" },
+  { label: "Architectural Design", href: "/architecture" },
+  { label: "Projects", href: "/projects" },
+  { label: "Contact", href: "/contact" },
+  { label: "About", href: "/about" },
 ];
 export default function MobileNav({ onClose }: { onClose: () => void }) {
   return (
