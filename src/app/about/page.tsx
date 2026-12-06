@@ -1,8 +1,8 @@
-import AboutHero from "@/components/AboutHero"
-import WhatWeDo from "@/components/WhatWeDo"
+import AboutHero from "@/features/about/about-hero"
+import WhatWeDo from "@/features/about/what-we-do"
 
 
-export default function Home() {
+export default function AboutPage() {
   return (
     <main>
         <AboutHero />

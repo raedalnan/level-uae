@@ -1,9 +1,9 @@
-import ContactMap from "@/components/ContactMap"
-import ContactInfoGrid from "@/components/ContactInfoGrid"
-import ContactSection from "@/components/ContactSection"
+import ContactMap from "@/features/contact/contact-map"
+import ContactInfoGrid from "@/features/contact/contact-info-grid"
+import ContactSection from "@/features/contact/contact-section"
 
 
-export default function Home() {
+export default function ContactPage() {
   return (
     <main>
         <ContactMap />

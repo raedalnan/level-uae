@@ -1,10 +1,3 @@
-// export default function Home() {
-//   return (
-//     <main>
-
-//     </main>
-//   );
-// }
 export default function ArchitectureDesign() {
   return (
     <section className="architecture-design bg-white px-6 py-20 text-gray-800">
@@ -37,7 +30,7 @@ export default function ArchitectureDesign() {
 
           <div className="overflow-hidden rounded-lg shadow-lg">
             <img
-              src="/hero.png"
+              src="/hero.webp"
               alt="Architectural Concept Rendering"
               className="h-72 w-full object-cover"
             />

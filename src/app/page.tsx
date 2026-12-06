@@ -1,10 +1,9 @@
-import BookingSteps from "@/components/booking-steps";
-import HeroSection from "@/components/hero-section";
-import PartnersSection from "@/components/partners-section";
-import ServicesSection from "@/components/services-section";
-import SubscribeSection from "@/components/subscribe-section";
-import Testimonials from "@/components/testimonials";
-import TopProjects from "@/components/top-projects";
+import HeroSection from "@/features/home/hero-section";
+import PartnersSection from "@/features/home/partners-section";
+import ServicesSection from "@/features/home/services-section";
+import SubscribeSection from "@/features/home/subscribe-section";
+import Testimonials from "@/features/home/testimonials";
+import TopProjects from "@/features/home/top-projects";
 
 export default function Home() {
   return (
@@ -12,9 +11,6 @@ export default function Home() {
       <HeroSection />
       <ServicesSection />
       <TopProjects />
-
-      {/* <AviationBanner /> */}
-      {/* <BookingSteps /> */}
       <Testimonials />
       <PartnersSection />
       <SubscribeSection />

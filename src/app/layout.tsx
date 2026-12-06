@@ -1,5 +1,5 @@
-import Footer from '@/components/footer';
-import Header from '@/components/header';
+import Footer from '@/components/site/footer';
+import Header from '@/components/site/header';
 import type { Metadata } from 'next';
 import { Poppins, Volkhov } from 'next/font/google';
 import './globals.css';
@@ -42,14 +42,7 @@ export const metadata: Metadata = {
       'Leading provider of BIM services, architectural design, and construction solutions in the UAE.',
     creator: '@leveluae',
   },
-  icons: {
-    icon: [
-      { url: '/favicon.ico' },
-      { url: '/favicon-16x16.png', sizes: '16x16', type: 'image/png' },
-      { url: '/favicon-32x32.png', sizes: '32x32', type: 'image/png' },
-    ],
-    apple: [{ url: '/apple-touch-icon.png', sizes: '180x180', type: 'image/png' }],
-  },
+  icons: { icon: { url: '/logo.svg', type: 'image/svg+xml' } },
   manifest: '/site.webmanifest',
 };
 
