@@ -17,30 +17,18 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: 'Level UAE - BIM & Architecture Solutions',
-  description:
-    'Leading provider of BIM services, architectural design, and construction solutions in the UAE. Expert in sustainable building design and project management.',
-  keywords:
-    'BIM services, architecture UAE, construction management, sustainable design, building information modeling, architectural design, UAE construction',
-  authors: [{ name: 'Level UAE' }],
-  creator: 'Level UAE',
-  publisher: 'Level UAE',
-  robots: 'index, follow',
+  title: 'Level UAE | Portfolio Demo',
+  description: 'A frontend portfolio prototype for an engineering consultancy. Not the official Level UAE website.',
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://leveluae.com',
-    title: 'Level UAE - BIM & Architecture Solutions',
-    description:
-      'Leading provider of BIM services, architectural design, and construction solutions in the UAE.',
-    siteName: 'Level UAE',
+    title: 'Level UAE | Portfolio Demo',
+    description: 'An unofficial frontend prototype displayed as portfolio work.',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Level UAE - BIM & Architecture Solutions',
-    description:
-      'Leading provider of BIM services, architectural design, and construction solutions in the UAE.',
-    creator: '@leveluae',
+    title: 'Level UAE | Portfolio Demo',
+    description: 'An unofficial frontend prototype displayed as portfolio work.',
   },
   icons: { icon: { url: '/logo.svg', type: 'image/svg+xml' } },
   manifest: '/site.webmanifest',
@@ -69,6 +57,9 @@ export default function RootLayout({
       <body
         className={`${volkhov.variable} ${poppins.variable} font-poppins bg-light-white antialiased`}
       >
+        <aside aria-label="Portfolio demo" className="bg-navy px-4 py-3 text-center text-sm leading-relaxed text-white">
+          <strong>Portfolio demo.</strong> This prototype is not the consultancy’s official website.
+        </aside>
         <Header />
         {children}
         <Footer />
