@@ -1,5 +1,6 @@
 import Footer from '@/components/site/footer';
 import Header from '@/components/site/header';
+import { Analytics } from '@vercel/analytics/next';
 import type { Metadata } from 'next';
 import { Poppins, Volkhov } from 'next/font/google';
 import './globals.css';
@@ -63,6 +64,7 @@ export default function RootLayout({
         <Header />
         {children}
         <Footer />
+        <Analytics />
       </body>
     </html>
   );
